@@ -3,6 +3,7 @@
 Official [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server for **[OfflineTabTools](https://offlinetabtools.com/)** — 42 zero-upload browser utilities (PDF merge/redactor/compressor, bank statement CSV cleaner, EXIF scrubber, AES-256 vault, SRT cleaner, Schedule C tax & mileage calculators) built by **[Hyperdrive](https://hyperdrive.build/)**.
 
 - **Web Suite:** [offlinetabtools.com](https://offlinetabtools.com/)
+- **Popular Zero-Upload PDF Tools:** [Compress PDF Under 2 MB Offline](https://offlinetabtools.com/tools/compress-pdf-under-2mb-offline) · [Sign PDF Offline](https://offlinetabtools.com/tools/sign-pdf-offline)
 - **Zero-Upload Architecture Proof:** [offlinetabtools.com/zero-upload-proof](https://offlinetabtools.com/zero-upload-proof)
 - **Streamable HTTP MCP Endpoint:** `https://offlinetabtools.com/mcp`
 - **Smallpdf & Acrobat Alternatives:** [Smallpdf Alternatives](https://offlinetabtools.com/alternatives/smallpdf) · [Adobe Acrobat Alternatives](https://offlinetabtools.com/alternatives/adobe-acrobat-online) · [iLovePDF Alternatives](https://offlinetabtools.com/alternatives/ilovepdf)
